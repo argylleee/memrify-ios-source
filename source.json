@@ -1,0 +1,48 @@
+{
+  "name": "memrify",
+  "identifier": "com.memrify.source",
+  "subtitle": "Your year in photos, made on your phone.",
+  "description": "The official source for memrify on iPhone.",
+  "iconURL": "https://raw.githubusercontent.com/argylleee/memrify-ios-source/main/icon.png",
+  "tintColor": "FF5A36",
+  "featuredApps": [
+    "com.memrify.app"
+  ],
+  "apps": [
+    {
+      "name": "memrify",
+      "bundleIdentifier": "com.memrify.app",
+      "developerName": "memrify",
+      "subtitle": "your memories, memorified.",
+      "localizedDescription": "memrify turns your own photo library into bold, shareable recap cards: your year or any month, told through your photos. Everything happens on your phone. Nothing is uploaded, there is no account, and it works in airplane mode.",
+      "iconURL": "https://raw.githubusercontent.com/argylleee/memrify-ios-source/main/icon.png",
+      "tintColor": "FF5A36",
+      "category": "photo-video",
+      "screenshots": [
+        "https://raw.githubusercontent.com/argylleee/memrify-ios-source/main/screenshots/01-C-09-light.png",
+        "https://raw.githubusercontent.com/argylleee/memrify-ios-source/main/screenshots/02-C-24-photos-light.png",
+        "https://raw.githubusercontent.com/argylleee/memrify-ios-source/main/screenshots/03-C-07-photos-light.png",
+        "https://raw.githubusercontent.com/argylleee/memrify-ios-source/main/screenshots/04-C-11-hero-light.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "localizedDescription": "First release: year and month recaps, your top 5 ranked by on-device AI, sticker cards, music and sharing.",
+          "downloadURL": "https://github.com/argylleee/memrify-ios-source/releases/download/v1.0.0/memrify-1.0.0.ipa",
+          "size": 27424079,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "memrify reads when your photos were taken to build your recap on this phone. Nothing is uploaded.",
+          "NSPhotoLibraryAddUsageDescription": "memrify saves a card to your photos only when you ask. Nothing is uploaded."
+        }
+      }
+    }
+  ],
+  "news": []
+}
