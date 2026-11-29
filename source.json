@@ -26,6 +26,15 @@
       ],
       "versions": [
         {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-11-29",
+          "localizedDescription": "Top photos on cards is on by default. Settings has Check for updates, and home reminds you to check 30 days after a release.",
+          "downloadURL": "https://github.com/argylleee/memrify-ios-source/releases/download/v1.0.1/memrify-1.0.1.ipa",
+          "size": 27425868,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-11-29",
