@@ -26,6 +26,15 @@
       ],
       "versions": [
         {
+          "version": "1.0.2",
+          "buildVersion": "3",
+          "date": "2026-12-03",
+          "localizedDescription": "Pick your own top five or keep the AI ranking. The top five favors sharp photos of people and never includes screenshots. Swap the summary card's photos. Every photo comes from the recap's own year or month, and the busiest-month wall shows every month.",
+          "downloadURL": "https://github.com/argylleee/memrify-ios-source/releases/download/v1.0.2/memrify-1.0.2.ipa",
+          "size": 27436883,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.0.1",
           "buildVersion": "2",
           "date": "2026-11-29",
